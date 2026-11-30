@@ -1,18 +1,22 @@
-/* MAKE A PARENT CONTAINER THAT IS DISPLAY FLEX TO CENTER THE DOT GRID. MAKE THE --cell-size INTO A CLAMP SO THE DOTS ALWAYS SIT AT THE EDGE OF THE SCREEN */
-
 
 .dots-overlay{
-    --cell-size: 110px;
-    background-image: radial-gradient(circle, rgba(140, 140, 140, 0.771)1px, rgba(0, 0, 0, 0) 1.5px);
-    background-size: var(--cell-size) var(--cell-size); 
-    background-position: calc(1px - var(--cell-size) / 2) calc(1px - var(--cell-size) / 2); opacity: 1;
+    --cell-size: calc(100vw / 12 - 5.3px);
+    @media(max-width: 768px){
+        --cell-size: calc(100vw / 4 - 16px);
+    }
 
-    z-index: 10;
-    width: 95vw;
-    height: 90vh;
+    background-image: radial-gradient(circle, rgba(140, 140, 140, 0.6)1px, rgba(0, 0, 0, 0) 1.5px);
+    background-size: var(--cell-size) var(--cell-size); 
+    background-position: calc(1px - var(--cell-size) / 2) calc(1px - var(--cell-size) / 2); 
+    opacity: 1;
+
+    z-index: 5;
+    width: calc(100% - 60px);
+    height: calc(100% - 60px);
+    max-height: 100%;
+    margin: 30px;
     position: fixed;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
+    top: 0;
+    left: 0;
 
 }

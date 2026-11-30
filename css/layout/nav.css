@@ -6,14 +6,15 @@
     width: 47vw;
     height: 3rem;
 
-    background: rgba(255, 255, 255, 0.75);
+    background: var(--trans-white);
     backdrop-filter: blur(15px);
     border-radius: 5px;
     display: flex;
     align-items: center;
     justify-content: space-between;
     padding: 0 15px;
-    transition: 300ms;
+    transition: 250ms;
+    z-index: 6;
 }
 
 .nav.inactive{
@@ -26,3 +27,5 @@
     font-size: 1.25rem;
     padding-top: 3px;
 }
+
+/* POSITION STICKY, BOTTOM calc(100vh + 10px) TOP 0; should put it into FIXED immediately and until it reaches its BOTTOM point, aka over the footer, then return to RELATIVE */

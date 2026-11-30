@@ -1,0 +1,74 @@
+
+.floating-box{
+    text-transform: uppercase;
+    position: fixed;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: var(--trans-white);
+    backdrop-filter: blur(15px);
+    border-radius: 10px;
+    z-index: 5;
+}
+
+.floating-box.inactive{
+    position: absolute;
+    bottom: calc(100vh + 10px);
+}
+
+/* #region TOP */
+
+.fbox-top{
+    height: 150px;
+    overflow: hidden;
+    transition: 250ms;
+    display: flex;
+}
+
+.fbox-top.inactive{
+    height: 0;
+}
+
+.fbox-top-left{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+}
+
+.fbox-heading{
+    font-family: var(--title-font);
+    font-weight: 400;
+    font-size: 20px;
+    word-spacing: 1.5px;
+}
+
+.fbox-textbox{
+
+}
+
+/* #endregion TOP */
+
+/* #region BOTTOM */
+
+.fbox-bottom{
+
+}
+
+.color-picker-btn{
+
+}
+
+.add-to-cart-btn{
+
+}
+
+.price{
+
+}
+
+.availability{
+
+}
+
+/* #endregion BOTTOM */
