@@ -1,4 +1,8 @@
 
+body{
+    position: relative;
+}
+
 .floating-box{
     text-transform: uppercase;
     position: fixed;
@@ -11,7 +15,7 @@
     z-index: 5;
 }
 
-.floating-box.inactive{
+.floating-box.active{
     position: absolute;
     bottom: calc(100vh + 10px);
 }
@@ -27,6 +31,10 @@
 
 .fbox-top.inactive{
     height: 0;
+}
+
+.fbox-top.active{
+    height: 150px;
 }
 
 .fbox-top-left{
