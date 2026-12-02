@@ -13,6 +13,7 @@ body{
     backdrop-filter: blur(15px);
     border-radius: 10px;
     z-index: 5;
+    padding: 0.85rem 0.95rem 0.95rem;
 }
 
 .floating-box.active{
@@ -26,7 +27,12 @@ body{
     height: 150px;
     overflow: hidden;
     transition: 250ms;
+    
     display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 150px;
 }
 
 .fbox-top.inactive{
@@ -41,7 +47,7 @@ body{
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-
+    height: 100%;
 }
 
 .fbox-heading{
@@ -52,31 +58,47 @@ body{
 }
 
 .fbox-textbox{
-
+    font-size: 12px;
+    word-spacing: 3px;
+    line-height: 1.5rem;
+    margin-bottom: 1.5rem;
 }
+
+.fbox-top-right{
+    height: 100%;
+}
+
+.fbox-img{
+    max-height: 75%;
+} 
 
 /* #endregion TOP */
 
 /* #region BOTTOM */
 
 .fbox-bottom{
-
+    font-size: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
 }
 
 .color-picker-btn{
-
+    background-color: white;
+    color: black;
+    width: 100%;
+    padding: 1rem;
+    border-radius: 6px;
+    text-align: center;
 }
 
 .add-to-cart-btn{
-
-}
-
-.price{
-
-}
-
-.availability{
-
+    background-color: black;
+    color: white;
+    width: 100%;
+    padding: 1rem;
+    border-radius: 6px;
+    text-align: center;
 }
 
 /* #endregion BOTTOM */
