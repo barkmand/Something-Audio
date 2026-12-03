@@ -27,5 +27,3 @@
     font-size: 1.25rem;
     padding-top: 3px;
 }
-
-/* POSITION STICKY, BOTTOM calc(100vh + 10px) TOP 0; should put it into FIXED immediately and until it reaches its BOTTOM point, aka over the footer, then return to RELATIVE */

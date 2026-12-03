@@ -4,6 +4,7 @@ export function scroll() {
 
     const nav = document.querySelector(".nav")
     const fBoxTop = document.querySelector(".fbox-top")
+    const fBox = document.querySelector(".floating-box")
     let position = window.pageYOffset;
     let check = false
     
@@ -28,7 +29,6 @@ export function scroll() {
     //   #region NOT REALLY STICKY POSITIONING
     
     const footer = document.querySelector(".footer")
-    const fBox = document.querySelector(".floating-box")
 
     const observer = new IntersectionObserver(entries => {
       entries.forEach((entry) => {
