@@ -3,18 +3,21 @@
         "id": "clr-0",
         "color": "red sidetext",
         "src": "assets/product-images/floats.png",
-        "price": "DKK 15.000"
+        "price": "DKK 15.000",
+        "availability": "add to cart" 
     },
     {
         "id": "clr-1",
         "color": "black sidetext",
         "src": "assets/product-images/floats.png",
-        "price": "DKK 15.000"
+        "price": "DKK 15.000",
+        "availability": "sold out" 
     },
     {
         "id": "clr-2",
         "color": "no sidetext",
         "src": "assets/product-images/floats.png",
-        "price": "DKK 15.000"
+        "price": "DKK 16.000",
+        "availability": "add to cart" 
     }
 ]
