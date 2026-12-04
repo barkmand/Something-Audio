@@ -14,6 +14,15 @@ main{
     border-radius: 10px;
     z-index: 5;
     padding: 0.85rem 0.95rem 0.95rem;
+    width: 600px;
+    max-width: 47vw;
+}
+
+@media(max-width: 768px){
+    .floating-box{
+        width: 95%;
+        max-width: 95%;
+    }
 }
 
 .floating-box.active{
